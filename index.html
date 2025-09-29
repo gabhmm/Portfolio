@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="barra-lateral">
+        <div class="foto-perfil">
+            <img src="gabriel_magalhaes.jpg" alt="Gabriel Magalhães">
+        </div>
+        <h1 class="nome">Gabriel Magalhães</h1>
+        <p class="curso">Estudante de Ciência da Computação</p>
+        
+        <nav class="navegacao">
+            <button class="nav-btn" data-target="sobre">Sobre</button>
+            <button class="nav-btn" data-target="habilidades">Habilidades</button>
+            <button class="nav-btn" data-target="projetos">Projetos</button>
+            <button class="nav-btn" data-target="contato">Contato</button>
+        </nav>
+    </div>
+
+    <div class="conteudo-principal">
+        <div class="secao ativa" id="sobre">
+            <h2 class="titulo-secao">Sobre Mim</h2>
+            <p class="texto-resumo">
+                Sou estudante de Ciência da Computação na ATITUS Educação. Com interesse em desenvolvimento back-end, inteligência artificial e ciência de dados.<br> 
+                Tenho experiência em projetos acadêmicos envolvendo HTML, CSS, JavaScript, Python e Java.<br> 
+                Busco oportunidades para aplicar meus conhecimentos em projetos desafiadores e continuar aprendendo novas tecnologias.
+            </p>
+        </div>
+
+        <div class="secao" id="habilidades">
+            <h2 class="titulo-secao">Linguagens</h2>
+            <div class="habilidades-container">
+                <div class="habilidade-item">
+                    <img src="python.png" alt="Python" class="habilidade-icon">
+                    <span class="habilidade-nome">Python</span>
+                </div>
+                <div class="habilidade-item">
+                    <img src="java.png" alt="Java" class="habilidade-icon">
+                    <span class="habilidade-nome">Java</span>
+                </div>
+                <div class="habilidade-item">
+                    <img src="html.png" alt="HTML5" class="habilidade-icon">
+                    <span class="habilidade-nome">HTML5</span>
+                </div>
+                <div class="habilidade-item">
+                    <img src="css.png" alt="CSS3" class="habilidade-icon">
+                    <span class="habilidade-nome">CSS3</span>
+                </div>
+                <div class="habilidade-item">
+                    <img src="js.png" alt="JavaScript" class="habilidade-icon">
+                    <span class="habilidade-nome">JavaScript</span>
+                </div>           
+            </div>
+
+            <h2 class="titulo-secao outros-titulo">Outros</h2>
+            <div class="habilidades-container">
+                <div class="habilidade-item">
+                    <img src="github.png" alt="GitHub" class="habilidade-icon">
+                    <span class="habilidade-nome">GitHub</span>
+                </div>
+                <div class="habilidade-item">
+                    <img src="git.png" alt="Git" class="habilidade-icon">
+                    <span class="habilidade-nome">Git</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="secao" id="projetos">
+            <h2 class="titulo-secao">Projetos</h2>
+            <p class="texto-resumo">
+                Em breve informações sobre meus projetos acadêmicos e pessoais.
+            </p>
+        </div>
+
+        <div class="secao" id="contato">
+            <h2 class="titulo-secao">Contato</h2>
+            <div class="contato-info">
+                <div class="contato-item">
+                    <i>📧</i> gabrielmmagalhaes19@gmail.com
+                </div>
+                <div class="contato-item">
+                    <i>📱</i> (54) 99697-5052
+                </div>
+                <div class="contato-item">
+                    <i>📍</i> Marau - RS
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
