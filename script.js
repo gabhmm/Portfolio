@@ -29,4 +29,5 @@ botoesNavegacao.forEach(botao => {
     });
 });
 
+// Mostrar a seção "Sobre" por padrão ao carregar a página
 mostrarSecao('sobre');

@@ -139,33 +139,132 @@ body {
     font-weight: bold;
 }
 
-.contato-info {
+/* Estilos para a seção de Projetos */
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.projeto-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.projeto-titulo {
+    font-size: 20px;
+    color: #400135;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #590232;
+    padding-bottom: 8px;
+}
+
+.projeto-descricao {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.projeto-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #400135;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    width: fit-content;
+}
+
+.projeto-link:hover {
+    background-color: #590232;
+}
+
+.projeto-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+/* Estilos para a seção de Contato */
+.contato-lista {
     margin-top: 20px;
 }
 
 .contato-item {
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
-    font-size: 16px;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.contato-item i {
-    margin-right: 10px;
-    color: #32005C;
+.contato-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contato-icone {
+    font-size: 24px;
+    margin-right: 20px;
+    width: 40px;
+    text-align: center;
+}
+
+.contato-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contato-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contato-link {
+    font-size: 16px;
+    color: #400135;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contato-link:hover {
+    color: #590232;
+    text-decoration: underline;
+}
+
+.contato-texto {
+    font-size: 16px;
+    color: #333;
 }
 
 @media (max-width: 768px) {
-    body {
-        flex-direction: column;
+    .contato-item {
+        padding: 12px;
     }
     
-    .barra-lateral {
-        width: 100%;
-        padding: 20px;
-    }
-    
-    .habilidades-container {
-        grid-template-columns: repeat(2, 1fr);
+    .contato-icone {
+        margin-right: 15px;
+        font-size: 20px;
     }
 }
