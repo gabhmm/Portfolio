@@ -1,0 +1,47 @@
+:root {
+    --cor-primaria: #400135;
+    --cor-secundaria: #590232;
+    --cor-terciaria: #8c0335;
+    --cor-quaternaria: #a6032f;
+    --cor-titulo: #0d0126;
+    --cor-borda: #32005C;
+    --cor-fundo: #f5f5f5;
+    --cor-fundo-card: #f9f9f9;
+    --cor-texto: #555;
+    --cor-texto-claro: #ecf0f1;
+    --cor-texto-curso: #d7bde2;
+    --cor-label: #666;
+    --cor-link: #400135;
+    --cor-link-hover: #590232;
+    --cor-contato: #333;
+
+    --font-principal: Arial, sans-serif;
+
+    --espaco-padrao: 20px;
+    --espaco-grande: 30px;
+    --espaco-pequeno: 10px;
+    --espaco-card: 25px;
+
+    --borda-radius: 8px;
+    --borda-radius-btn: 5px;
+    --borda-perfil: 3px solid var(--cor-secundaria);
+
+    --largura-barra: 250px;
+    --largura-foto-perfil: 150px;
+    --altura-foto-perfil: 150px;
+    --largura-icone: 50px;
+    --altura-icone: 50px;
+    --largura-icone-contato: 40px;
+    --altura-icone-contato: 40px;
+    --largura-projeto-icon: 20px;
+    --altura-projeto-icon: 20px;
+}
+
+@import url('reset.css');
+@import url('sidebar.css');
+@import url('main-content.css');
+@import url('section-sobre.css');
+@import url('section-habilidades.css');
+@import url('section-projetos.css');
+@import url('section-contato.css');
+@import url('responsive.css');

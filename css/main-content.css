@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--cor-fundo);
+}
+
+.conteudo-principal {
+    flex: 1;
+    padding: 40px;
+    background-color: white;
+    overflow-y: auto;
+}
+
+.secao {
+    display: none;
+    margin-bottom: 40px;
+}
+
+.secao.ativa {
+    display: block;
+}
+
+.titulo-secao {
+    font-size: 24px;
+    color: var(--cor-titulo);
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--cor-borda);
+}
+
+.outros-titulo {
+    margin-top: 40px;
+}
+
+.texto-resumo {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--cor-texto);
+}

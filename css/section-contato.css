@@ -1,0 +1,54 @@
+.contato-lista {
+    margin-top: var(--espaco-padrao);
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: var(--cor-fundo-card);
+    border-radius: var(--borda-radius);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contato-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contato-imagem {
+    width: var(--largura-icone-contato);
+    height: var(--altura-icone-contato);
+    margin-right: var(--espaco-padrao);
+    object-fit: contain;
+}
+
+.contato-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contato-label {
+    font-size: 14px;
+    color: var(--cor-label);
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contato-link {
+    font-size: 16px;
+    color: var(--cor-link);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contato-link:hover {
+    color: var(--cor-link-hover);
+    text-decoration: underline;
+}
+
+.contato-texto {
+    font-size: 16px;
+    color: var(--cor-contato);
+}

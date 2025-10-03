@@ -1,0 +1,63 @@
+.barra-lateral {
+    width: var(--largura-barra);
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: var(--espaco-grande) var(--espaco-padrao);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.foto-perfil {
+    width: var(--largura-foto-perfil);
+    height: var(--altura-foto-perfil);
+    border-radius: 50%;
+    margin-bottom: var(--espaco-padrao);
+    overflow: hidden;
+    border: var(--borda-perfil);
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nome {
+    font-size: 22px;
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto-claro);
+}
+
+.curso {
+    font-size: 16px;
+    color: var(--cor-texto-curso);
+    margin-bottom: var(--espaco-padrao);
+}
+
+.navegacao {
+    width: 100%;
+    margin-top: var(--espaco-padrao);
+}
+
+.nav-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: var(--espaco-pequeno);
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: none;
+    border-radius: var(--borda-radius-btn);
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: var(--cor-terciaria);
+}
+
+.nav-btn.ativo {
+    background-color: var(--cor-quaternaria);
+}

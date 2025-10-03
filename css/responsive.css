@@ -1,0 +1,38 @@
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+    
+    .barra-lateral {
+        width: 100%;
+        padding: var(--espaco-padrao);
+    }
+    
+    .sobre-item {
+        padding: 15px;
+    }
+    
+    .sobre-imagem {
+        margin-right: 15px;
+        width: 45px;
+        height: 45px;
+    }
+    
+    .habilidades-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .projetos-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .contato-item {
+        padding: 12px;
+    }
+    
+    .contato-imagem {
+        margin-right: 15px;
+        width: 35px;
+        height: 35px;
+    }
+}

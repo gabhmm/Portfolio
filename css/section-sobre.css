@@ -1,0 +1,44 @@
+.sobre-lista {
+    margin-top: var(--espaco-padrao);
+}
+
+.sobre-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: var(--cor-fundo-card);
+    border-radius: var(--borda-radius);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.sobre-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-imagem {
+    width: var(--largura-icone);
+    height: var(--altura-icone);
+    margin-right: var(--espaco-padrao);
+    object-fit: contain;
+}
+
+.sobre-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.sobre-label {
+    font-size: 16px;
+    color: var(--cor-primaria);
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.sobre-texto {
+    font-size: 15px;
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
